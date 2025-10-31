@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Sell your soul today</title>
+  <style>
+    body {
+      font-family: "Trebuchet MS", sans-serif;
+      background-color: #111;
+      color: #eee;
+      text-align: center;
+      padding-top: 100px;
+    }
+    button {
+      background: crimson;
+      color: white;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 8px;
+      font-size: 18px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: darkred;
+    }
+  </style>
+</head>
+<body>
+  <h1>Welcome to the depths of the world</h1>
+  <p>Click below to totally sell your soul and gain 1 credit</p>
+  <button onclick="startContract()">Begin</button>
+
+  <script>
+    function startContract() {
+      if (confirm("Sell your soul??")) {
+        let name = prompt("Sign here");
+        if (name) {
+          alert("Thank you, " + name + " your contributions to world domination are greatly apreciated\nyou have been granted 1 devils credit as promised");
+        } else {
+          alert(":(");
+        }
+      } else {
+        alert(":(");
+      }
+    }
+  </script>
+</body>
+</html>
